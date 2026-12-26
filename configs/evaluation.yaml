@@ -1,0 +1,10 @@
+{
+  "dataset": "vidore/vidore_v3_energy",
+  "revision": "0f6e77a3f73911e7c7834835391229d2a623e8c0",
+  "language": "en",
+  "document_language": "fr",
+  "seed": 42,
+  "page_budget": null,
+  "page_base": null,
+  "approved_documents": {}
+}
